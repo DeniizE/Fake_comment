@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "total_comments": 21,
+    "total_runtime_seconds": 209.18,
+    "model": "llama3:8b",
+    "decision_thresholds": {
+      "bot": ">= 0.80",
+      "uncertain": "0.40 – 0.79",
+      "human": "< 0.40"
+    }
+  },
+  "results": [
+    {
+      "comment_id": 1,
+      "comment": "Test Veri Sayısı   : 20",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": false,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.3,
+      "label": "human",
+      "reason": "The review is very short and lacks specific details, which is unusual for a Turkish user's review."
+    },
+    {
+      "comment_id": 2,
+      "comment": "Ya herkes şahane stok yap öyle iyi derken inanmamıştım. Mükemmel bir ürün. Bayıldım. Islak saçta bile mükemmel performans var. Düşünmeden alın derim",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": true,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.7,
+      "label": "uncertain",
+      "reason": "The review contains generic praise ('Ya herkes şahane stok yap öyle iyi derken inanmamıştım') and lacks specific details about the product's performance, which is unusual for a Turkish reviewer."
+    },
+    {
+      "comment_id": 3,
+      "comment": "sağlam ve güzel paketlenmişti gayet kullanışlı kardeşime aldım çok beğendi",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": false,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.2,
+      "label": "human",
+      "reason": "The review is short and lacks specific details, which could indicate a bot-generated review. However, the use of personal pronouns (kardeşime) and the mention of a specific person (kardeşime) suggests that it may be written by a human."
+    },
+    {
+      "comment_id": 4,
+      "comment": "Paketleme güzeldi, ürün de gayet güzel geldi arkadaşıma hediye aldım çok sevdi",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": false,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.3,
+      "label": "human",
+      "reason": "The review is short and lacks specific details about the product, which is unusual for Turkish users who often provide more context. Additionally, the praise seems overly generic."
+    },
+    {
+      "comment_id": 5,
+      "comment": "Ürün kullandım kızıma aldık harika muhakkak alınması gereken bir ürün",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": true,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.3,
+      "label": "human",
+      "reason": "The review is very short and contains generic praise, which are common characteristics of bot-generated reviews."
+    },
+    {
+      "comment_id": 6,
+      "comment": "#Gıdamühendisibiranne tavsiyesi ile aldım. Kızım ve kendim için aldım. Düzleştirmesi kurutması güzel.",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": false,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.2,
+      "label": "human",
+      "reason": "The review is short and lacks specific details, which is unusual for a Turkish reviewer. However, the tone and language used are still somewhat natural."
+    },
+    {
+      "comment_id": 7,
+      "comment": "Uzun suredir almaya cesaretim yoktu kisa ve seyrek saçlarimi kuafore gitmekten kurtardi.. kargoda cok hizliydi tşk ederim..hic duşunmeden alin derim🙏🙏",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": false,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.6,
+      "label": "uncertain",
+      "reason": "The review contains generic praise and a high level of enthusiasm, which is uncommon in genuine Turkish reviews. Additionally, the use of emojis and repetitive phrases (e.g., 'tşk ederim') are not typical of human-written reviews."
+    },
+    {
+      "comment_id": 8,
+      "comment": "Mükemmel ötesi bir ürün kesinlikle parasını fazlasıyla hak ediyor kuaförüm evde olsun diyenler mutlaka bulundurun",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": true,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.7,
+      "label": "uncertain",
+      "reason": "The review contains generic praise ('Mükemmel') and lacks specific details about the product, which are common characteristics of bot-generated reviews."
+    },
+    {
+      "comment_id": 9,
+      "comment": "Tam bir fiyat performans",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": true,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.6,
+      "label": "uncertain",
+      "reason": "The review is very short and contains generic praise, which are common characteristics of bot-written reviews."
+    },
+    {
+      "comment_id": 10,
+      "comment": "sağlam geldi kardeşim için aldım oneririm",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": false,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.3,
+      "label": "human",
+      "reason": "The review is very short and lacks specific details, which is unusual for a Turkish reviewer. However, the language used is still somewhat natural and doesn't scream 'bot' to me."
+    },
+    {
+      "comment_id": 11,
+      "comment": "çok güzel bir ürün artık kuaföre gitmekten kurtuldum saçlarımı ister dalgalı ister düz fön çekip şekillendiriyorum",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": false,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.7,
+      "label": "uncertain",
+      "reason": "The review is very short and lacks specific details, which is unusual for a Turkish reviewer. The praise is also overly generic."
+    },
+    {
+      "comment_id": 12,
+      "comment": "kendime ve kuzenime aldım çok güzel geldi ben bu kadar beklemiyordum çok beğendim özenli paketleme yapılmıştı teşekkür ederim ☺️🥰",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": false,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.2,
+      "label": "human",
+      "reason": "The review contains specific details about the product (özenli paketleme) and is not overly generic or short, but still has a positive tone that might be characteristic of a bot-generated review."
+    },
+    {
+      "comment_id": 13,
+      "comment": "fiyatını tam olarak hakeden bir ürün saçı yıpratıp kopartmıyor gerçekten çok güzel kargo özenli çok beğendim alın derim",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": false,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.3,
+      "label": "human",
+      "reason": "The review contains generic praise and lacks specific details, which is uncommon in Turkish reviews. However, the reviewer's enthusiasm and use of personal pronouns ('ben' - I) suggest a human writer."
+    },
+    {
+      "comment_id": 14,
+      "comment": "Ürün çok güzel gayet de kuaför fön etkisi yapıyor, bebekli biri olarak harika derim",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": true,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.6,
+      "label": "uncertain",
+      "reason": "The review is very short and contains generic praise ('Ürün çok güzel'), which are common characteristics of bot-written reviews."
+    },
+    {
+      "comment_id": 15,
+      "comment": "güzel bi ürün kızım için aldım",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": false,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.3,
+      "label": "human",
+      "reason": "The review is very short and lacks specific details, which is unusual for a human-written review in Turkish e-commerce context."
+    },
+    {
+      "comment_id": 16,
+      "comment": "iyiki almışım cok beğendim kızım için almıştım",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": false,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.3,
+      "label": "human",
+      "reason": "The review is very short and lacks specific details, which is unusual for a human-written review in Turkish e-commerce context."
+    },
+    {
+      "comment_id": 17,
+      "comment": "Kivircik ve ince telli saçlarım dümdüz oldu kesinlikle alin cok iyi",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": false,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.7,
+      "label": "uncertain",
+      "reason": "The review is very short and lacks specific details, which is unusual for a Turkish reviewer. The praise is also overly generic."
+    },
+    {
+      "comment_id": 18,
+      "comment": "Harika yine indirime girince stok yapacağım",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": true,
+        "has_detail": false,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.6,
+      "label": "uncertain",
+      "reason": "The review is very short and contains generic praise ('harika' means 'great'), which are common characteristics of bot-generated reviews."
+    },
+    {
+      "comment_id": 19,
+      "comment": "harika gerçekten çok çok çok beğendim ve aldım aldırdım ablama ve yeğenime",
+      "signals": {
+        "short_comment": false,
+        "generic_praise": true,
+        "has_detail": false,
+        "has_hesitation": true
+      },
+      "bot_probability": 0.7,
+      "label": "uncertain",
+      "reason": "The review contains excessive use of superlatives ('çok' meaning 'very' or 'extremely') and generic praise, which is uncommon in genuine Turkish reviews."
+    },
+    {
+      "comment_id": 20,
+      "comment": "Tam bir fiyat performans",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": true,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.6,
+      "label": "uncertain",
+      "reason": "The review is very short and contains generic praise, which are common characteristics of bot-written reviews."
+    },
+    {
+      "comment_id": 21,
+      "comment": "Ürün gayet güzel severek kullanıyorum paketlem çok güzel satıcıya teşekkür ederim",
+      "signals": {
+        "short_comment": true,
+        "generic_praise": false,
+        "has_detail": true,
+        "has_hesitation": false
+      },
+      "bot_probability": 0.2,
+      "label": "human",
+      "reason": "The review is short and lacks specific details, which is unusual for a Turkish reviewer. However, the tone and language used are still somewhat natural."
+    }
+  ]
+}
